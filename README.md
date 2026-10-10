@@ -376,3 +376,30 @@ const { signature } = await payByName('alice.threews.sol', '5', {
 ---
 
 Part of [three.ws](https://three.ws), the open-source platform for 3D AI agents. This repository is exported from the [monorepo](https://github.com/nirholas/three.ws/tree/main/packages/names), which is the source of truth: open issues here, and send larger changes there.
+
+<!-- three.ws:growth -->
+## Support the project
+
+If names saves you time, **[star it on GitHub](https://github.com/nirholas/names)**. Stars are how other developers and AI agents find the repositories worth trusting, and they cost you one click.
+
+Know someone who would use it? [Post on X](https://twitter.com/intent/tweet?text=names%3A%20ENS%20%2B%20SNS%20name%20resolution%2C%20*.threews.sol%20subdomain%20minting%2C%20and%20pay-by-name%20in%20one%20import&url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fnames) · [Share on Bluesky](https://bsky.app/intent/compose?text=names%3A%20ENS%20%2B%20SNS%20name%20resolution%2C%20*.threews.sol%20subdomain%20minting%2C%20and%20pay-by-name%20in%20one%20import%20https%3A%2F%2Fgithub.com%2Fnirholas%2Fnames) · [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fnames) · [Submit to Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fnirholas%2Fnames&t=names%3A%20ENS%20%2B%20SNS%20name%20resolution%2C%20*.threews.sol%20subdomain%20minting%2C%20and%20pay-by-name%20in%20one%20import) · [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fnames&title=names%3A%20ENS%20%2B%20SNS%20name%20resolution%2C%20*.threews.sol%20subdomain%20minting%2C%20and%20pay-by-name%20in%20one%20import)
+
+## Built for AI agents too
+
+Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt). Point an agent at `https://github.com/nirholas/names` and it has the context it needs.
+
+## More from the same author
+
+- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme): the full catalog, grouped by topic
+- [three.ws](https://three.ws): the platform for 3D AI agents with Solana wallets, a skill marketplace and x402 payments
+- Questions or ideas: [open an issue](https://github.com/nirholas/names/issues) or [start a discussion](https://github.com/nirholas/names/discussions)
+
+## Contributors
+
+[![Contributors](https://contrib.rocks/image?repo=nirholas/names)](https://github.com/nirholas/names/graphs/contributors)
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=nirholas/names&type=Date)](https://www.star-history.com/#nirholas/names&Date)
+
+<!-- /three.ws:growth -->
